@@ -1,11 +1,8 @@
 #!/usr/bin/env bash
-# Workspace BAI setup as three processes so Node can free RSS between steps.
-# Do not fold these into one `bai init`.
+# Same file in every Thunderstorm app. Logic lives in ./service.
 set -euo pipefail
-root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-cd "${root}"
-
-bash "${root}/build-and-install.sh" init  -up=build-and-install -bt -up=root
-bash "${root}/build-and-install.sh" --local
-bash "${root}/build-and-install.sh" -i -nb
-bash "${root}/build-and-install.sh"
+project="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+# shellcheck source=scripts/use-service.sh
+source "${project}/scripts/use-service.sh"
+ensure_service "$project"
+exec "${SERVICE_DIR}/.cursor/initial-setup.sh" "$@"

@@ -1,0 +1,17 @@
+{
+  "deploySaSlug": "replace-slug",
+  "units": ["@app/backend", "@app/frontend-vite"],
+  "backendUnit": "@app/backend",
+  "smoke": {
+    "userAgent": "deploy-smoke",
+    "mcpPath": "",
+    "planes": {
+      "staging": {},
+      "prod": {}
+    },
+    "units": {
+      "@app/backend": {"role": "backend"},
+      "@app/frontend-vite": {"role": "hosting", "folder": "frontend-vite"}
+    }
+  }
+}

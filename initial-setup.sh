@@ -1,7 +1,8 @@
 #!/bin/bash
-
-bash build-and-install.sh -fs -th -p -cox
-bash build-and-install.sh --local
-bash build-and-install.sh --backup
-bash build-and-install.sh -i -all
-
+# Same file in every Thunderstorm app. Logic lives in ./service.
+set -euo pipefail
+project="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=scripts/use-service.sh
+source "${project}/scripts/use-service.sh"
+ensure_service "$project"
+exec "${SERVICE_DIR}/.cursor/initial-setup.sh" "$@"

@@ -13,7 +13,7 @@ cd thunderstorm-sample
 git submodule update --init --recursive
 ```
 
-`_thunderstorm` is a git submodule. An empty `_thunderstorm/` means the tree cannot compile.
+`_thunderstorm` and `service` are git submodules. An empty `_thunderstorm/` means the tree cannot compile. `service` is `nu-art-js/nu-art-service`. The root scripts are launchers. Project data is [`thunder-scripts.json`](thunder-scripts.json).
 
 Then from repo root:
 
@@ -21,7 +21,7 @@ Then from repo root:
 bash build-and-install.sh init
 ```
 
-This repo’s `build-and-install.sh` injects `--ts-version` from [`version-thunderstorm.json`](version-thunderstorm.json) (currently **0.500.11**). The upstream BAI wrapper still defaults to `~0.401.0` and does **not** read that file. Always go through this script.
+`build-and-install.sh` runs `service/build-and-install.sh`. That script passes `--ts-version=~0.500.0`. The upstream BAI wrapper still defaults to `~0.401.0`. Always go through this script.
 
 Confirm after init:
 
