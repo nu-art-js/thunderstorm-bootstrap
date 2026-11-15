@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Same file in every Thunderstorm app. Logic lives in ./service.
+# Same file in every Thunderstorm app. Logic lives in .cache/nu-art-service.
 set -euo pipefail
 project="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # shellcheck source=scripts/use-service.sh

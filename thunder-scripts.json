@@ -1,4 +1,5 @@
 {
+  "serviceVersion": "v0.1.0",
   "deploySaSlug": "replace-slug",
   "units": ["@app/backend", "@app/frontend-vite"],
   "backendUnit": "@app/backend",

@@ -2,6 +2,3 @@
 	path = _thunderstorm
 	url = git@github.com:nu-art-js/thunderstorm.git
 	branch = main
-[submodule "service"]
-	path = service
-	url = git@github.com:nu-art-js/nu-art-service.git
