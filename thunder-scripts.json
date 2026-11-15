@@ -1,7 +1,7 @@
 {
   "serviceVersion": "v0.1.0",
   "deploySaSlug": "replace-slug",
-  "units": ["@app/backend", "@app/frontend-vite"],
+  "units": ["@app/backend", "@app/frontend"],
   "backendUnit": "@app/backend",
   "smoke": {
     "userAgent": "deploy-smoke",
@@ -12,7 +12,7 @@
     },
     "units": {
       "@app/backend": {"role": "backend"},
-      "@app/frontend-vite": {"role": "hosting", "folder": "frontend-vite"}
+      "@app/frontend": {"role": "hosting", "folder": "frontend-vite"}
     }
   }
 }

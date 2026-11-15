@@ -86,7 +86,7 @@ export GCP_PROJECT_ID=<real-gcp-project>
 |--------|---------|
 | Build | `bai` or `bai -up=<regexp>` |
 | Backend (SSL, port 8002) | `bai -nb -up=@app/backend -l` |
-| Vite frontend (port 8001) | `bai -nb -up=@app/frontend-vite -lf` |
+| Vite frontend (port 8001) | `bai -nb -up=@app/frontend -lf` |
 | Harness unit tests | `bai -t -nb -tt=pure -up=e2e-harness` |
 | Product e2e | `bai -t -nb -tt=pure -up=@app/e2e$` |
 | Firebase module tests | `bai -t -nb -tt=firebase -up=<package>` |
