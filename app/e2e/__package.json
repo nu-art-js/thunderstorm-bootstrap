@@ -2,12 +2,11 @@
   "name": "@app/e2e",
   "version": "{{APP_VERSION}}",
   "private": true,
-  "description": "Sample product journey E2E (test-only)",
+  "description": "Product journey E2E (test-only)",
   "keywords": [
     "e2e",
     "test",
-    "thunderstorm",
-    "sample"
+    "thunderstorm"
   ],
   "license": "Apache-2.0",
   "author": "TacB0sS",
@@ -19,7 +18,6 @@
     "@nu-art/e2e-harness": "?",
     "@nu-art/http-client": "?",
     "@nu-art/api-types": "?",
-    "@nu-art/password-auth-shared": "?",
     "@nu-art/user-account-shared": "?",
     "@nu-art/ts-common": "?"
   },

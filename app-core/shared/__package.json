@@ -1,0 +1,35 @@
+{
+  "name": "@app/app-core-shared",
+  "version": "{{APP_VERSION}}",
+  "private": true,
+  "description": "Design-language type vocabulary — names only, no values",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "tsc"
+  },
+  "publishConfig": {
+    "directory": "dist",
+    "linkDirectory": true
+  },
+  "dependencies": {
+    "@nu-art/ts-common": "?"
+  },
+  "devDependencies": {
+    "@types/chai": "?",
+    "@types/mocha": "?"
+  },
+  "unitConfig": {
+    "type": "typescript-lib"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    },
+    "./*": {
+      "types": "./*.d.ts",
+      "import": "./*.js"
+    }
+  }
+}

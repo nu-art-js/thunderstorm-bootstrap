@@ -2,3 +2,6 @@
 	path = _thunderstorm
 	url = git@github.com:nu-art-js/thunderstorm.git
 	branch = main
+[submodule "_thunderstorm-ext"]
+	path = _thunderstorm-ext
+	url = git@github.com:nu-art-js/thunderstorm-extensions.git

@@ -1,0 +1,44 @@
+{
+  "name": "@app/app-core-frontend",
+  "version": "{{APP_VERSION}}",
+  "private": true,
+  "description": "Design-language primitives — class names over CSS variables",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "tsc"
+  },
+  "publishConfig": {
+    "directory": "dist",
+    "linkDirectory": true
+  },
+  "dependencies": {
+    "@app/app-core-shared": "?",
+    "@nu-art/ts-common": "?",
+    "@nu-art/thunder-core": "?",
+    "@nu-art/thunder-widgets": "?",
+    "react": "?",
+    "react-dom": "?"
+  },
+  "devDependencies": {
+    "@types/react": "?",
+    "@types/react-dom": "?",
+    "@types/chai": "?",
+    "@types/mocha": "?"
+  },
+  "unitConfig": {
+    "type": "typescript-lib"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "sass": "./styles/primitives.scss"
+    },
+    "./*": {
+      "types": "./*.d.ts",
+      "import": "./*.js",
+      "sass": "./*.scss"
+    }
+  }
+}

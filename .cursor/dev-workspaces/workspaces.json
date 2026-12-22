@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/nu-art-js/agent-skill--launch-workspace/main/skills/launch-workspace/workspaces.schema.json",
   "workspaces": {
-    "sample-dev": {
-      "title": "Sample Dev",
+    "bootstrap-dev": {
+      "title": "Bootstrap Dev",
       "root": ".",
       "panes": [
         { "label": "watch", "command": "bai -w -wbt" },

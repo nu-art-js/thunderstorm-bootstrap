@@ -34,7 +34,7 @@ Storm on Cloud Run reads `/_config/default` then `/_config/app` (local still rea
       }
     },
     "ModuleBE_AccountDB": {
-      "canRegister": true
+      "canRegister": false
     },
     "ModuleBE_SessionDB": {
       "jwtSigner": {

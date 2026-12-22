@@ -12,7 +12,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com:nu-art-js/thunderstorm-template.git"
+    "url": "git+ssh://git@github.com:nu-art-js/thunderstorm-bootstrap.git"
   },
   "license": "Apache-2.0",
   "author": "TacB0sS",
@@ -29,10 +29,13 @@
     "@nu-art/thunder-ui-modules": "?",
     "@nu-art/thunder-widgets": "?",
     "@nu-art/user-account-frontend": "?",
-    "@nu-art/password-auth-frontend": "?",
+    "@nu-art/idp-client": "?",
+    "@app/app-core-shared": "?",
+    "@app/app-core-frontend": "?",
     "@nu-art/ts-styles": "?",
     "react": "?",
     "react-dom": "?",
+    "react-router": "?",
     "react-router-dom": "?"
   },
   "devDependencies": {
@@ -61,25 +64,23 @@
     "envs": {
       "local": {
         "config": {
-          "configUrl": "http://127.0.0.1:8004/_config/frontend/manager.json?ns=demo-project-default-rtdb"
+          "configUrl": "http://127.0.0.1:8004/_config/frontend/manager.json?ns=replace-local-default-rtdb"
         },
-        "projectId": "demo-project"
-      },
-      "dev": {
-        "config": {
-          "configUrl": "https://replace-dev-default-rtdb.firebaseio.com/_config/frontend/manager.json"
-        },
-        "projectId": "replace-dev"
+        "projectId": "replace-local"
       },
       "staging": {
+        "hostingSite": "replace-staging",
         "config": {
-          "configUrl": "https://replace-staging-default-rtdb.firebaseio.com/_config/frontend/manager.json"
+          "hostingSite": "replace-staging",
+          "configUrl": "https://replace-staging-default-rtdb.firebaseio.com/_config/frontend/replace-staging.json"
         },
         "projectId": "replace-staging"
       },
       "prod": {
+        "hostingSite": "replace-prod",
         "config": {
-          "configUrl": "https://replace-prod-default-rtdb.firebaseio.com/_config/frontend/manager.json"
+          "hostingSite": "replace-prod",
+          "configUrl": "https://replace-prod-default-rtdb.firebaseio.com/_config/frontend/replace-prod.json"
         },
         "projectId": "replace-prod"
       }

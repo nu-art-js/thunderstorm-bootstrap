@@ -14,7 +14,7 @@ export class ModuleFE_App_Class
 
 	protected init() {
 		window.addEventListener('load', () => {
-			this.logInfo('Thunderstorm template FE (Vite) loaded!');
+			this.logInfo('Thunderstorm bootstrap FE loaded');
 		});
 	}
 }
