@@ -2,7 +2,7 @@
 
 Clone source for a new Thunderstorm product. Sign-in is the org IdP. Product spec lives in Beamz, not `_docs/specs`.
 
-**Use BAI only.** `bai` is `bash build-and-install.sh` from this repo root.
+**Use BAI only.** `bai` is `bash build-and-install.sh` from this repo root. Root scripts are hooks: they shallow-clone `serviceVersion` from [`thunder-scripts.json`](thunder-scripts.json) into `.cache/nu-art-service` and exec there. Do not copy that logic into a product.
 
 ```bash
 git clone --recurse-submodules git@github.com:nu-art-js/thunderstorm-bootstrap.git

@@ -12,6 +12,9 @@ error_message.txt
 **/node_modules
 
 node_modules
+dist
+dist-iife
+dist-test
 pnpm-lock.yaml
 pnpm-workspace.yaml
 package.json
