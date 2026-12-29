@@ -12,7 +12,7 @@
     },
     "units": {
       "@app/backend": {"role": "backend"},
-      "@app/frontend": {"role": "hosting", "folder": "frontend-vite"}
+      "@app/frontend": {"role": "hosting", "folder": "frontend"}
     }
   }
 }
