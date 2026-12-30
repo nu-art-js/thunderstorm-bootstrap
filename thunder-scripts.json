@@ -1,5 +1,5 @@
 {
-  "serviceVersion": "v0.1.4",
+  "serviceVersion": "latest",
   "deploySaSlug": "replace-slug",
   "units": ["@app/backend", "@app/frontend"],
   "backendUnit": "@app/backend",
